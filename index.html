@@ -237,20 +237,33 @@
   tick(); setInterval(tick,15000);
 
   var eventByTicker = {
-    VRTX:'2026-11-02', IREN:'2026-11-05', CEG:'2026-11-09',
-    PLUG:'2026-11-09', QUBT:'2026-11-09',
-    POET:'2026-11-16', CRDO:'2026-12-01', SPCX:'2026-12-08'
+    META:'2027-01-27', CVX:'2027-01-28', IREN:'2027-02-03',
+    CEG:'2027-02-08', VRTX:'2027-02-09', SPCX:'2027-01-19',
+    PLUG:'2027-03-01', QUBT:'2027-03-01', POET:'2027-03-01',
+    CRDO:'2027-03-02'
   };
   var events = [
-    {label:'Retail Sales (Oct) 8:30am ET (macro) - hot print feeds Dec hike pricing', iso:'2026-11-17'},
-    {label:'NVDA FQ3 earnings (AMC ~4:20pm ET, call 5pm) - first print without Huang (resigned Nov 12; CFO Kress interim CEO). Consensus ~$109B rev. AI-infra sector binary for CRDO/IREN/POET', iso:'2026-11-17'},
-    {label:'FOMC minutes (Oct 27-28 mtg)',                iso:'2026-11-18'},
-    {label:'PLUG Global Symposium (9am-12pm ET, online)', iso:'2026-11-19'},
-  {label:'Anthropic IPO first trade (prices Nov 18 PM) - AI-sector sentiment read', iso:'2026-11-19'},
-    {label:'CRDO FQ2 earnings (AMC, company-confirmed)',  iso:'2026-12-01'},
-    {label:'SPCX Dec lockup cliff (eligible share count unverified: sources cite ~342M to ~798M)', iso:'2026-12-08'},
-    {label:'FOMC decision (Dec 8-9) - hike near fully priced after hot Oct CPI', iso:'2026-12-09'},
-    {label:'CPI (Nov) 8:30am ET (macro)',                 iso:'2026-12-10'}
+    {label:"House vote on AI chip export-control package (Senate passed Dec 20; needs two-thirds) - sector binary for CRDO / IREN / POET", iso:'2026-12-21'},
+    {label:"SPCX Starship Flight 16, window opens 4pm ET (75 min) - result lands after the close. Sunday attempt scrubbed", iso:'2026-12-21'},
+    {label:"Consumer Confidence (Dec) 10am ET (macro)", iso:'2026-12-22'},
+    {label:"PCE (Nov) + GDP Q3 third est. + durable goods 8:30am ET (macro)", iso:'2026-12-23'},
+    {label:"Early close 1pm ET; market closed Fri Dec 25", iso:'2026-12-24'},
+    {label:"FOMC minutes (Dec 8-9 mtg) 2pm ET", iso:'2026-12-30'},
+    {label:"Jobs report (Dec) 8:30am ET (macro, BLS)", iso:'2027-01-08'},
+    {label:"CPI (Dec) 8:30am ET (macro, BLS)", iso:'2027-01-13'},
+    {label:"PPI (Dec) 8:30am ET (macro, BLS)", iso:'2027-01-14'},
+    {label:"SPCX Q4 earnings - EARLIEST est. (sources range Jan 19 to Feb 25, unconfirmed). Up to ~352M extended-lockup shares release 2 trading days after the print", iso:'2027-01-19'},
+    {label:"FOMC decision 2pm ET (Jan 26-27)", iso:'2027-01-27'},
+    {label:"META Q4 + MSFT FQ2 + IBM Q4 earnings (AMC, est., unconfirmed)", iso:'2027-01-27'},
+    {label:"CVX Q4 earnings (est. Jan 28-29, unconfirmed)", iso:'2027-01-28'},
+    {label:"IREN FQ2 earnings (earliest est.; sources range Feb 3 to Feb 17, unconfirmed)", iso:'2027-02-03'},
+    {label:"ORLY Q4 earnings (est., unconfirmed) - rotation queue", iso:'2027-02-03'},
+    {label:"CEG Q4 earnings (est. Feb 8 pre-market; one source says Feb 23, unconfirmed)", iso:'2027-02-08'},
+    {label:"VRTX Q4 earnings (est., unconfirmed)", iso:'2027-02-09'},
+    {label:"VRTX povetacicept FDA decision due NO LATER THAN this date - can land any day before", iso:'2027-02-28'},
+    {label:"PLUG / QUBT / POET Q4 earnings (earliest est.; QUBT and POET sources run to Mar 30-31, unconfirmed)", iso:'2027-03-01'},
+    {label:"CRDO FQ3 earnings (est. from early-March pattern, unconfirmed)", iso:'2027-03-02'},
+    {label:"SPCX extended-lockup release, up to ~176M shares", iso:'2027-03-18'}
   ];
 
   function flagFor(tk){
@@ -296,13 +309,16 @@
   })();
 
   // ---- swing screen (reviewed manually; refreshed by the morning task) ----
-  var screenDate = '2026-11-17';
+  var screenDate = '2026-12-21';
   var candidates = [
-  {n:'Stand aside', v:'watch', h:'Nov 16: Nasdaq -2.5%, S&P -1.9%, Dow -1.4%; NVDA -4.1% to $156 (~10% below pre-resignation close). Micron -7.6%, Intel -7%, AMD -5.6% on new AI-chip export rule. 10Y 5.15%, VIX ~24, Dec hike near fully priced. Retail Sales 8:30am + NVDA AMC today, FOMC minutes Nov 18, Anthropic IPO Nov 19 - binaries stacked. Nothing clears the 50% floor.'},
-  {n:'CRDO / IREN / POET (held, spec)', v:'block', h:'POET printed Nov 16: record rev $1.03M (+244% y/y) but missed ~$1.60M est; 30k-engine backlog slips to Q2 2027 on wafer/yield constraints; shares -11%. NVDA prints tonight (sector binary), CRDO Dec 1 AMC. No tactical options through these; no averaging down before NVDA resolves. POET re-entry needs a written thesis - a guide slip is a thesis hit, not a discount.'},
-  {n:'CEG (held, core)', v:'watch', h:'Post-print Nov 9 (beat + guide raise). Window open but still no thesis/entry/stop on file - do not add size until documented.'},
-  {n:'MSFT / IBM / ORLY', v:'watch', h:'All post-print. MSFT -1.1% Nov 16 with the tape - no thesis change. IBM securities-fraud probe and ORLY NAPA bid overhang remain unscheduled binaries. Re-screen on live quotes Nov 18 after NVDA settles.'}
-];
+    {n:"Stand aside", v:"watch", h:"Mon Dec 21: two event risks today (House chip-export vote, Starship 4pm ET), then PCE + GDP Wed, a 1pm close Thu and a holiday Fri. S&P 500 gained 3.3% last week; 10Y near 5%. Thin tape after a fast rally is a chase, not a setup. Nothing clears the 50% floor."},
+    {n:"CRDO / IREN / POET (held, spec)", v:"block", h:"Sector binary: House votes on AI chip export curbs today. No new tactical entries until the result is out and traded. IREN still has ~$6B of FY27 capex to fund; print est. Feb 3-4."},
+    {n:"SPCX (held, spec)", v:"block", h:"Starship Flight 16 today, window opens at the close - result cannot be traded in the regular session. Q4 print could come as early as Jan 19 (unconfirmed), with ~352M shares unlocking 2 trading days later."},
+    {n:"QUBT (held, spec)", v:"watch", h:"No company binary until Mar (est.). Still no thesis/entry/stop on file - do not size until documented."},
+    {n:"META (held, core) / MSFT (queue)", v:"watch", h:"Both est. Jan 27 AMC, same day as FOMC. No pre-print directional scoring. Post-print re-entry is the compliant version of any thesis."},
+    {n:"CVX / CEG / VRTX / PLUG (held, core)", v:"watch", h:"Core holds. VRTX FDA decision on povetacicept is due by Feb 28 and can land any day - treat as an open binary, no tactical options. CVX est. Jan 28-29, CEG est. Feb 8, PLUG est. Mar 1."},
+    {n:"IBM / ORLY (queue)", v:"watch", h:"IBM Q4 est. moved to Jan 27 (was Jan 20); fraud-probe flag stays on. ORLY NAPA bid still unresolved; print est. Feb 3."}
+  ];
   (function renderScreen(){
     var map={watch:['b-soon','WATCH'],fail:['b-far','FAILS TEST'],block:['b-imminent','BLOCKED']};
     var h='';
