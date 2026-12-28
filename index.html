@@ -243,27 +243,27 @@
     CRDO:'2027-03-01'
   };
   var events = [
-    {label:"PCE (Nov) RELEASED: core 3.4% y/y, highest since 2023; headline 3.8%. Q3 GDP third est. 4.3% (macro)", iso:'2026-12-23'},
-    {label:"Early close 1pm ET; market closed Fri Dec 25", iso:'2026-12-24'},
-    {label:"FOMC minutes (Dec 8-9 mtg) 2pm ET", iso:'2026-12-30'},
-    {label:"Chip export bill: approx. end of the White House sign/veto window (some reports say Dec 31). Trump is hinting at a veto, undecided - can land ANY day before. Sector binary for CRDO / IREN / POET", iso:'2027-01-02'},
+    {label:"FOMC minutes (Dec 8-9 mtg, hiked to 4.00-4.25%) 2pm ET", iso:'2026-12-30'},
+    {label:"Jobless claims 8:30am ET; bonds close 2pm ET, stocks full session. Last session before the chip law and a three-day weekend", iso:'2026-12-31'},
+    {label:"Chip export bill BECOMES LAW. Trump said Dec 27 he will not sign and will let it through. US market closed on the day. Live risk is now China's response (rare earth curbs or ban reportedly weighed) - can land ANY day. Sector binary for CRDO / IREN / POET", iso:'2027-01-01'},
     {label:"Jobs report (Dec) 8:30am ET (macro, BLS)", iso:'2027-01-08'},
-    {label:"US-China trade truce expires (Jan 9 11:59pm ET / Jan 10, a weekend) - extension announced, terms not published. China reportedly weighing a rare earth export ban over the chip bill", iso:'2027-01-09'},
+    {label:"US Affiliates Rule (50% export rule) pause ends unless Commerce publishes an extension - none found as of Dec 28", iso:'2027-01-10'},
     {label:"CPI (Dec) 8:30am ET (macro, BLS)", iso:'2027-01-13'},
     {label:"PPI (Dec) 8:30am ET (macro, BLS)", iso:'2027-01-14'},
     {label:"SPCX Q4 earnings - EARLIEST est. (sources range Jan 19 to Feb 25, unconfirmed). Up to ~352M extended-lockup shares release 2 trading days after the print", iso:'2027-01-19'},
+    {label:"CVX Q4 earnings - EARLIEST est. (sources range Jan 22 to Jan 29, unconfirmed)", iso:'2027-01-22'},
     {label:"FOMC decision 2pm ET (Jan 26-27)", iso:'2027-01-27'},
-    {label:"META Q4 + MSFT FQ2 + IBM Q4 earnings (AMC, est., unconfirmed; one source has MSFT Jan 26)", iso:'2027-01-27'},
-    {label:"CVX Q4 earnings - EARLIEST est. (sources split Jan 22 vs Jan 29, unconfirmed)", iso:'2027-01-22'},
-    {label:"IREN FQ2 earnings (earliest est.; sources range Feb 3 to Feb 17, unconfirmed)", iso:'2027-02-03'},
-    {label:"ORLY Q4 earnings (est., unconfirmed) - rotation queue", iso:'2027-02-03'},
-    {label:"CEG Q4 earnings (est. Feb 8 pre-market; one source says Feb 23, unconfirmed)", iso:'2027-02-08'},
-    {label:"VRTX Q4 earnings (est., unconfirmed)", iso:'2027-02-09'},
+    {label:"META Q4 + MSFT FQ2 + IBM Q4 earnings (AMC, est., unconfirmed; one source has IBM Jan 26)", iso:'2027-01-27'},
+    {label:"IREN FQ2 earnings (earliest est.; most sources now Feb 4, range to Feb 17, unconfirmed)", iso:'2027-02-03'},
+    {label:"ORLY Q4 earnings (est., unconfirmed; company set last year's date on Jan 2) - rotation queue", iso:'2027-02-03'},
+    {label:"CEG Q4 earnings (EARLIEST est. Feb 8; others say Feb 23-24, unconfirmed)", iso:'2027-02-08'},
+    {label:"VRTX Q4 earnings (earliest est.; sources range Feb 9 to Feb 11, unconfirmed)", iso:'2027-02-09'},
     {label:"VRTX povetacicept FDA decision due NO LATER THAN this date - can land any day before", iso:'2027-02-28'},
     {label:"POET Q4 earnings + first quarterly call - date set by the company", iso:'2027-03-01'},
     {label:"PLUG / QUBT Q4 earnings (earliest est., unconfirmed; PLUG sources run to Mar 4, QUBT to Mar 31)", iso:'2027-03-01'},
     {label:"CRDO FQ3 earnings (earliest est.; sources range Mar 1 to Mar 9, unconfirmed)", iso:'2027-03-01'},
-    {label:"SPCX extended-lockup release, up to ~176M shares", iso:'2027-03-18'}
+    {label:"SPCX extended-lockup release, up to ~176M shares", iso:'2027-03-18'},
+    {label:"US-China trade truce expires (extended from Jan 10; does not cover chip export controls)", iso:'2027-07-10'}
   ];
 
   function flagFor(tk){
@@ -309,15 +309,15 @@
   })();
 
   // ---- swing screen (reviewed manually; refreshed by the morning task) ----
-  var screenDate = '2026-12-23';
+  var screenDate = '2026-12-28';
   var candidates = [
-    {n:"Stand aside", v:"watch", h:"Wed Dec 23: core PCE hit 3.4%, highest since 2023, with a January hike largely priced and the 10Y near 5%. The chip bill decision can land any hour. 1pm close Thu, closed Fri, thin tape. Nothing clears the 50% floor."},
-    {n:"CRDO / IREN / POET (held, spec)", v:"block", h:"Trump is hinting at a veto but has not decided. Veto and signature point opposite ways, and China is reportedly weighing a rare earth ban. No dip-buy and no veto bet until it resolves - correlated names, one bet."},
-    {n:"SPCX (held, spec)", v:"block", h:"Both Starship stages caught Dec 22. Up about 5-6% Wed morning on a report of ~$250B in 2027 Nvidia chip purchases - a chase, not an entry. Q4 print could come as early as Jan 19 (unconfirmed), with up to ~352M shares unlocking 2 trading days later."},
+    {n:"Stand aside", v:"watch", h:"Mon Dec 28 premarket: S&P futures about -0.6%, Nasdaq 100 about -1.1%, VIX about 17. Two weekend shocks: Trump will let the chip bill become law Jan 1, and the US struck military sites in Havana. 10Y about 5.03%, January hike ~85% priced. Fed minutes Wed, market closed Fri. Nothing clears the 50% floor."},
+    {n:"CRDO / IREN / POET (held, spec)", v:"block", h:"The sign-or-veto question is answered: it becomes law Jan 1. The next unknown is China's retaliation, which has no date. CRDO closed at $94.15 Dec 24 (-2.9%); AI and chip names are lower premarket. No dip-buy, no puts chasing the gap - correlated names, one bet."},
+    {n:"SPCX (held, spec)", v:"block", h:"Closed at $155.15 Dec 24, slightly lower premarket. Q4 print could come as early as Jan 19 (unconfirmed), with up to ~352M shares unlocking 2 trading days later. No new entry."},
     {n:"QUBT (held, spec)", v:"watch", h:"No company binary until Mar (est.). Still no thesis/entry/stop on file - do not size until documented."},
-    {n:"META (held, core) / MSFT (queue)", v:"watch", h:"META up 11% in five sessions to $732 (Dec 22 close) - extended, core hold, not a chase. Both est. Jan 27 AMC, same day as FOMC. No pre-print directional scoring."},
-    {n:"CVX / CEG / VRTX / PLUG (held, core)", v:"watch", h:"Core holds. Crude down about 3% Wed after Trump said no immediate Iran strike plan; tanker headlines continue, so CVX risk cuts both ways. CVX print est. moved up to Jan 22 at the earliest (was Jan 28). VRTX FDA decision due by Feb 28, can land any day - no tactical options."},
-    {n:"IBM / ORLY (queue)", v:"watch", h:"IBM Q4 est. Jan 27; fraud-probe flag stays on. ORLY NAPA bid: no resolution found; print est. Feb 3 to Feb 10."}
+    {n:"META (held, core) / MSFT (queue)", v:"watch", h:"META closed at $736.89 Dec 24 and is about 1% lower premarket after a 12% seven-session run. Core hold, extended, not a chase. Both est. Jan 27 AMC, same day as FOMC. No pre-print directional scoring."},
+    {n:"CVX / CEG / VRTX / PLUG (held, core)", v:"watch", h:"Core holds. WTI about $81, flat despite the Cuba strike; possible US-Iran talks against Hormuz tanker attacks, so CVX risk cuts both ways. CVX print could come Jan 22. VRTX FDA decision due by Feb 28, can land any day - no tactical options."},
+    {n:"IBM / ORLY (queue)", v:"watch", h:"IBM Q4 est. Jan 27; fraud-probe flag stays on. ORLY NAPA bid: no resolution found; print est. Feb 3, date may be set this week."}
   ];
   (function renderScreen(){
     var map={watch:['b-soon','WATCH'],fail:['b-far','FAILS TEST'],block:['b-imminent','BLOCKED']};
